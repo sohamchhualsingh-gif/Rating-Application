@@ -1,0 +1,107 @@
+[
+  {
+    "id": "poll-3",
+    "title": "Primary Morning Fuel Source",
+    "description": "Which beverage powers your brain gears up to full-throttle first thing in the morning?",
+    "createdAt": "2026-06-07T17:08:24.607Z",
+    "totalVotes": 140,
+    "options": [
+      {
+        "id": "opt-3-1",
+        "pollId": "poll-3",
+        "optionText": "Specialty Black Coffee",
+        "voteCount": 65
+      },
+      {
+        "id": "opt-3-2",
+        "pollId": "poll-3",
+        "optionText": "Ceremonial Matcha Latte",
+        "voteCount": 42
+      },
+      {
+        "id": "opt-3-3",
+        "pollId": "poll-3",
+        "optionText": "Organic Green / Jasmine Tea",
+        "voteCount": 18
+      },
+      {
+        "id": "opt-3-4",
+        "pollId": "poll-3",
+        "optionText": "Pure Ice-Cold Water",
+        "voteCount": 15
+      }
+    ]
+  },
+  {
+    "id": "poll-2",
+    "title": "Preferred Theme Mode",
+    "description": "What color theme keeps you most productive during long, late-night coding sessions?",
+    "createdAt": "2026-06-06T17:08:24.607Z",
+    "totalVotes": 320,
+    "options": [
+      {
+        "id": "opt-2-1",
+        "pollId": "poll-2",
+        "optionText": "Dark / Midnight Mode",
+        "voteCount": 180
+      },
+      {
+        "id": "opt-2-2",
+        "pollId": "poll-2",
+        "optionText": "Full Solarized Light",
+        "voteCount": 25
+      },
+      {
+        "id": "opt-2-3",
+        "pollId": "poll-2",
+        "optionText": "Nord / Slate Accent Warmth",
+        "voteCount": 75
+      },
+      {
+        "id": "opt-2-4",
+        "pollId": "poll-2",
+        "optionText": "System Auto Sync",
+        "voteCount": 40
+      }
+    ]
+  },
+  {
+    "id": "poll-1",
+    "title": "Favorite Frontend Framework for 2026",
+    "description": "Which modern web development library or framework do you prefer for building interactive user interfaces?",
+    "createdAt": "2026-06-05T17:08:24.606Z",
+    "totalVotes": 485,
+    "options": [
+      {
+        "id": "opt-1-1",
+        "pollId": "poll-1",
+        "optionText": "React 19 / Next.js",
+        "voteCount": 215
+      },
+      {
+        "id": "opt-1-2",
+        "pollId": "poll-1",
+        "optionText": "Vue 3 / Nuxt.js",
+        "voteCount": 110
+      },
+      {
+        "id": "opt-1-3",
+        "pollId": "poll-1",
+        "optionText": "Svelte 5 / SvelteKit",
+        "voteCount": 95
+      },
+      {
+        "id": "opt-1-4",
+        "pollId": "poll-1",
+        "optionText": "SolidJS",
+        "voteCount": 35
+      },
+      {
+        "id": "opt-1-5",
+        "pollId": "poll-1",
+        "optionText": "Angular (Signals)",
+        "voteCount": 30
+      }
+    ]
+  }
+]

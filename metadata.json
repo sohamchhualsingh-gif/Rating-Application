@@ -1,0 +1,6 @@
+{
+  "name": "PollCraft",
+  "description": "A complete, modern full-stack polling application to create custom surveys, cast candidate votes, view standings with progress bar metrics, and explore interactive dashboard analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
