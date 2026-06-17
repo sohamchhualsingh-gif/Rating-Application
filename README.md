@@ -174,4 +174,4 @@ The Express router automatically mounts the static client build and serves API r
 - [x] **Create Poll (`GET /poll/create`)**: Validations (required elements, bounds of 2-6 limit, duplicate filtering).
 - [x] **Vote Screen (`GET /poll/<id>`)**: Stylish clickable radios, checkmarks, and smooth transitions.
 - [x] **Results Page (`GET /poll/<id>/results`)**: Progressive filling meters, crown winning badges, recalculators.
-- [x] **Dashboard (`GET /dashboard`)**: Multi-card summaries, spotlight winner, and detailed timeline streams list.
+
